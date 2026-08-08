@@ -1,7 +1,6 @@
 {
-  "name": "my-preset-app",
-  "version": "0.0.1",
-  "type": "module",
+  "name": "ngounly-jewelry",
+  "version": "0.0.2",
   "private": true,
   "scripts": {
     "dev": "next dev",

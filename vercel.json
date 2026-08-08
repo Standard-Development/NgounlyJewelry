@@ -1,0 +1,4 @@
+{
+  "buildCommand": "cd mobile-app && npm run build",
+  "outputDirectory": "mobile-app/.next"
+}
